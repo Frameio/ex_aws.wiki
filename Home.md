@@ -1,1 +1,1 @@
-Welcome to the ex_aws wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the ex_aws wiki!
